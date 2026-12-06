@@ -1,5 +1,5 @@
 # sub-urls 订阅源清单 —— HPNAs 定时自动维护
-# 更新: 2026-12-04 03:28:09
+# 更新: 2026-12-07 03:22:31
 https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.txt
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt
@@ -154,3 +154,4 @@ https://raw.githubusercontent.com/free-nodes/clashfree/main/README.md
 https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/README.md
 https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/README.md
 https://raw.githubusercontent.com/yugezhang27-bit/my-free-nodes/main/clash.yaml
+https://raw.githubusercontent.com/nodesradar/nodesradar-ar/main/README.md
